@@ -14,7 +14,7 @@ Números da carteira que eu opero.
 
 | Indicador | Número |
 |---|---|
-| 💰 **Mídia na carteira** | **+R$ 2,5 milhões** nos últimos 12 meses |
+| 💰 **Mídia na carteira** | **+R$ 2,7 milhões** nos últimos 12 meses |
 | 📈 **Recorde mensal** | **R$ 353 mil** em mídia em novembro de 2026 |
 | 🛋️ **Loja de móveis** | **Faturamento dobrado** com anúncio direto pro WhatsApp |
 
