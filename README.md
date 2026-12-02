@@ -80,3 +80,11 @@ Números da carteira que eu opero.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SamuelMedeiroos/SamuelMedeiroos/output/cobrinha-claro.svg">
   <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/SamuelMedeiroos/SamuelMedeiroos/output/cobrinha-escuro.svg">
 </picture>
+
+<br>
+
+### 📫 Contato
+
+<p>
+  <a href="https://www.linkedin.com/in/samuel-de-medeiros/"><img src="https://img.shields.io/badge/LinkedIn-samuel--de--medeiros-0A0E14?style=for-the-badge&labelColor=0A66C2&logo=linkedin&logoColor=white" alt="LinkedIn de Samuel Medeiros"></a>
+</p>
